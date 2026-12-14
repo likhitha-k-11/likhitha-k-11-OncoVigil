@@ -1,0 +1,6 @@
+{
+  "name": "OncoVigil",
+  "description": "Uncertainty-aware and explainable breast tumour classification powered by the RACE-XGB framework and Wisconsin Diagnostic Breast Cancer dataset.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
